@@ -32,6 +32,36 @@ def _ms(iso: str) -> int:
     return int(datetime.fromisoformat(iso).timestamp() * 1000)
 
 
+# Daily stock bars already read in this run, one entry a symbol: the first day
+# asked for and Alpaca's bars from it. Each caller keeps only the bars after its
+# own entry, so bars from an earlier start serve a later one. Asking once a
+# symbol, not once a ticket, keeps a settlement inside Alpaca's 200 a minute.
+_STOCK: dict[str, tuple[str, list[dict]]] = {}
+
+
+def _stock_bars(sym: str, start: str) -> list[dict]:
+    held = _STOCK.get(sym)
+    if held is None or held[0] > start:
+        _STOCK[sym] = (start, dr.stock_bars([sym], start, log=lambda *_: None).get(sym, []))
+    return _STOCK[sym][1]
+
+
+def _prefetch_stocks(tickets) -> None:
+    """Read every due stock ticket's bars in one request, from the earliest entry."""
+    now, first = datetime.now(timezone.utc), {}
+    for t in tickets:
+        if (t.get("market") == "equity" and t.get("status") == "open"
+                and datetime.fromisoformat(t["due"]) <= now):
+            sym = t["symbol"].replace("/", "")
+            day = datetime.fromisoformat(t["entry_time"]).strftime("%Y-%m-%d")
+            first[sym] = min(first.get(sym, day), day)
+    if not first:
+        return
+    got = dr.stock_bars(sorted(first), min(first.values()), log=lambda *_: None)
+    for sym in first:
+        _STOCK[sym] = (min(first.values()), got.get(sym, []))
+
+
 def settle_one(t: dict) -> bool:
     """Settle one ticket if its horizon has closed. True when it changed."""
     if t.get("status") != "open" or datetime.fromisoformat(t["due"]) > datetime.now(timezone.utc):
@@ -40,7 +70,7 @@ def settle_one(t: dict) -> bool:
     if t.get("market") == "equity":
         # Daily stock bars from Alpaca, the sessions after the entry close.
         start = datetime.fromisoformat(t["entry_time"]).strftime("%Y-%m-%d")
-        got = dr.stock_bars([sym], start, log=lambda *_: None).get(sym, [])
+        got = _stock_bars(sym, start)
         bars = [r for r in dr.stock_rows(got) if r[0] > _ms(t["entry_time"])]
     else:
         bars = dr.live_bars(sym, t["frame"], _ms(t["entry_time"]))
@@ -103,7 +133,7 @@ def _bars(o: dict, after_iso: str) -> list:
     sym = o["symbol"].replace("/", "")
     if o.get("market") == "equity":
         start = datetime.fromisoformat(after_iso).strftime("%Y-%m-%d")
-        got = dr.stock_bars([sym], start, log=lambda *_: None).get(sym, [])
+        got = _stock_bars(sym, start)
         return [r for r in dr.stock_rows(got) if r[0] >= _ms(after_iso)]
     return [r for r in dr.live_bars(sym, o["frame"], _ms(after_iso)) if r[0] >= _ms(after_iso)]
 
@@ -247,7 +277,12 @@ def forward_summary(data: Path) -> dict:
 
 def settle(data: Path) -> int:
     changed = pull_orders(data)
-    for f in sorted((data / "forward").glob("????-??-??.json")) if (data / "forward").is_dir() else []:
+    forward = sorted((data / "forward").glob("????-??-??.json")) if (data / "forward").is_dir() else []
+    tickets = [t for f in forward for t in json.loads(f.read_text()).values()]
+    tickets += [t for f in sorted((data / "runs").glob("*.json"))
+                for t in json.loads(f.read_text()).get("tickets", [])]
+    _prefetch_stocks(tickets)
+    for f in forward:
         held = json.loads(f.read_text())
         n = sum(settle_one(t) for t in held.values())
         if n:

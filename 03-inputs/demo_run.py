@@ -344,6 +344,26 @@ def _alpaca_keys() -> tuple[str, str]:
     return key, secret
 
 
+def _get_with_backoff(requests, url: str, head: dict, q: dict, tries: int = 6):
+    """One Alpaca request, waited out and asked again while it answers 429.
+
+    The free data plan allows 200 requests a minute, and a scan followed by a
+    settlement can spend that. Alpaca says when the minute resets in
+    X-RateLimit-Reset (epoch seconds); without it the wait doubles from 5 s.
+    """
+    for i in range(tries):
+        r = requests.get(url, headers=head, params=q, timeout=60)
+        if r.status_code != 429 or i == tries - 1:
+            return r
+        wait = 5 * 2 ** i
+        try:
+            wait = max(1.0, min(65.0, float(r.headers["X-RateLimit-Reset"]) - time.time() + 1))
+        except (KeyError, ValueError):
+            pass
+        time.sleep(wait)
+    return r
+
+
 def stock_bars(symbols: list[str], start: str, log=print) -> dict[str, list[dict]]:
     """Daily bars for every symbol from `start`, split and dividend adjusted.
 
@@ -363,7 +383,7 @@ def stock_bars(symbols: list[str], start: str, log=print) -> dict[str, list[dict
                      adjustment="all", feed=feed, limit=10000)
             if token:
                 q["page_token"] = token
-            r = requests.get(ALPACA_BARS, headers=head, params=q, timeout=60)
+            r = _get_with_backoff(requests, ALPACA_BARS, head, q)
             if r.status_code == 403 and feed == "sip":
                 ok = False
                 break
