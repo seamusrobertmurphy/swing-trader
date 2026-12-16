@@ -28,7 +28,7 @@ jobs:
       cancel-in-progress: false
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -37,5 +37,15 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      # Now and then deploy-pages cannot find the artifact that the step
+      # above has just uploaded ("Fetching artifact metadata failed"), a fault
+      # on GitHub's side: 3 of 37 deploys from 1 to 15 December. The artifact
+      # is there, so wait a minute and ask once more before failing the run.
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
