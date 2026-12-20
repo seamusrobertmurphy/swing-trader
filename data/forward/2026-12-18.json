@@ -16,7 +16,7 @@
 "confidence": 5,
 "call": "BUY",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -31,7 +31,13 @@
 "clears": true
 },
 "target": 47114.78,
-"stop": 43557.409999999996
+"stop": 43557.409999999996,
+"how": "target",
+"exit_price": 47114.78,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.053004,
+"after_cost": 0.051004,
+"settled": "2026-12-20T05:29:45+00:00"
 },
 "preset:best:crypto|ETH/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|ETH/USDT|2026-12-18T04:00:00+00:00",
@@ -50,7 +56,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -65,7 +71,13 @@
 "clears": false
 },
 "target": 1513.2914285714285,
-"stop": 1386.1642857142856
+"stop": 1386.1642857142856,
+"how": "target",
+"exit_price": 1513.2914285714285,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.059327,
+"after_cost": 0.057327,
+"settled": "2026-12-20T05:29:45+00:00"
 },
 "preset:best:crypto|ZEC/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|ZEC/USDT|2026-12-18T04:00:00+00:00",
@@ -84,7 +96,7 @@
 "confidence": 5,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -99,7 +111,13 @@
 "clears": true
 },
 "target": 697.8142857142858,
-"stop": 621.5928571428572
+"stop": 621.5928571428572,
+"how": "time",
+"exit_price": 663.2,
+"exit_time": "2026-12-20T04:00:00+00:00",
+"ret": 0.025039,
+"after_cost": 0.023039,
+"settled": "2026-12-20T05:29:46+00:00"
 },
 "preset:best:crypto|SOL/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|SOL/USDT|2026-12-18T04:00:00+00:00",
@@ -118,7 +136,7 @@
 "confidence": 5,
 "call": "BUY",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -133,7 +151,13 @@
 "clears": true
 },
 "target": 58.49142857142857,
-"stop": 54.07928571428571
+"stop": 54.07928571428571,
+"how": "target",
+"exit_price": 58.49142857142857,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.052951,
+"after_cost": 0.050951,
+"settled": "2026-12-20T05:29:46+00:00"
 },
 "preset:best:crypto|XRP/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|XRP/USDT|2026-12-18T04:00:00+00:00",
@@ -152,7 +176,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -167,7 +191,13 @@
 "clears": false
 },
 "target": 0.8019000000000001,
-"stop": 0.7491000000000001
+"stop": 0.7491000000000001,
+"how": "stop",
+"exit_price": 0.7491000000000001,
+"exit_time": "2026-12-18T16:00:00+00:00",
+"ret": -0.022956,
+"after_cost": -0.024956,
+"settled": "2026-12-20T05:29:46+00:00"
 },
 "preset:best:crypto|BNB/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|BNB/USDT|2026-12-18T04:00:00+00:00",
@@ -186,7 +216,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -201,7 +231,13 @@
 "clears": false
 },
 "target": 451.26,
-"stop": 424.91999999999996
+"stop": 424.91999999999996,
+"how": "target",
+"exit_price": 451.26,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.040489,
+"after_cost": 0.038489,
+"settled": "2026-12-20T05:29:47+00:00"
 },
 "preset:best:crypto|UNI/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|UNI/USDT|2026-12-18T04:00:00+00:00",
@@ -220,7 +256,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -235,7 +271,13 @@
 "clears": false
 },
 "target": 4.218857142857143,
-"stop": 3.8785714285714286
+"stop": 3.8785714285714286,
+"how": "target",
+"exit_price": 4.218857142857143,
+"exit_time": "2026-12-18T20:00:00+00:00",
+"ret": 0.056828,
+"after_cost": 0.054828,
+"settled": "2026-12-20T05:29:47+00:00"
 },
 "preset:best:crypto|NEAR/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|NEAR/USDT|2026-12-18T04:00:00+00:00",
@@ -254,7 +296,7 @@
 "confidence": 5,
 "call": "BUY",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -269,7 +311,13 @@
 "clears": true
 },
 "target": 2.3871428571428575,
-"stop": 2.1814285714285715
+"stop": 2.1814285714285715,
+"how": "target",
+"exit_price": 2.3871428571428575,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.060952,
+"after_cost": 0.058952,
+"settled": "2026-12-20T05:29:48+00:00"
 },
 "preset:best:crypto|DOGE/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|DOGE/USDT|2026-12-18T04:00:00+00:00",
@@ -288,7 +336,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -303,7 +351,13 @@
 "clears": false
 },
 "target": 0.04828428571428571,
-"stop": 0.044587857142857144
+"stop": 0.044587857142857144,
+"how": "target",
+"exit_price": 0.04828428571428571,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.053782,
+"after_cost": 0.051782,
+"settled": "2026-12-20T05:29:48+00:00"
 },
 "preset:best:crypto|SUI/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|SUI/USDT|2026-12-18T04:00:00+00:00",
@@ -322,7 +376,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -337,7 +391,13 @@
 "clears": false
 },
 "target": 0.5953857142857143,
-"stop": 0.5489071428571429
+"stop": 0.5489071428571429,
+"how": "target",
+"exit_price": 0.5953857142857143,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.0549,
+"after_cost": 0.0529,
+"settled": "2026-12-20T05:29:48+00:00"
 },
 "preset:best:crypto|ENA/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|ENA/USDT|2026-12-18T04:00:00+00:00",
@@ -356,7 +416,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -371,7 +431,13 @@
 "clears": false
 },
 "target": 0.1258857142857143,
-"stop": 0.11255714285714287
+"stop": 0.11255714285714287,
+"how": "target",
+"exit_price": 0.1258857142857143,
+"exit_time": "2026-12-19T16:00:00+00:00",
+"ret": 0.075946,
+"after_cost": 0.073946,
+"settled": "2026-12-20T05:29:49+00:00"
 },
 "preset:best:crypto|ARB/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|ARB/USDT|2026-12-18T04:00:00+00:00",
@@ -390,7 +456,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -405,7 +471,13 @@
 "clears": false
 },
 "target": 0.11172857142857141,
-"stop": 0.10253571428571429
+"stop": 0.10253571428571429,
+"how": "target",
+"exit_price": 0.11172857142857141,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.058036,
+"after_cost": 0.056036,
+"settled": "2026-12-20T05:29:49+00:00"
 },
 "preset:best:crypto|ADA/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|ADA/USDT|2026-12-18T04:00:00+00:00",
@@ -424,7 +496,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -439,7 +511,13 @@
 "clears": false
 },
 "target": 0.13490000000000002,
-"stop": 0.1253
+"stop": 0.1253,
+"how": "stop",
+"exit_price": 0.1253,
+"exit_time": "2026-12-18T16:00:00+00:00",
+"ret": -0.024903,
+"after_cost": -0.026903,
+"settled": "2026-12-20T05:29:50+00:00"
 },
 "preset:best:crypto|LINK/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|LINK/USDT|2026-12-18T04:00:00+00:00",
@@ -458,7 +536,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -473,7 +551,13 @@
 "clears": false
 },
 "target": 7.9388571428571435,
-"stop": 7.345071428571428
+"stop": 7.345071428571428,
+"how": "target",
+"exit_price": 7.9388571428571435,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.05248,
+"after_cost": 0.05048,
+"settled": "2026-12-20T05:29:50+00:00"
 },
 "preset:best:crypto|TRX/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|TRX/USDT|2026-12-18T04:00:00+00:00",
@@ -492,7 +576,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -507,7 +591,13 @@
 "clears": false
 },
 "target": 0.28294285714285716,
-"stop": 0.27702857142857146
+"stop": 0.27702857142857146,
+"how": "target",
+"exit_price": 0.28294285714285716,
+"exit_time": "2026-12-19T12:00:00+00:00",
+"ret": 0.014132,
+"after_cost": 0.012132,
+"settled": "2026-12-20T05:29:50+00:00"
 },
 "preset:best:crypto|PEPE/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|PEPE/USDT|2026-12-18T04:00:00+00:00",
@@ -526,7 +616,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -541,7 +631,13 @@
 "clears": false
 },
 "target": 4.014285714285715e-06,
-"stop": 3.6028571428571427e-06
+"stop": 3.6028571428571427e-06,
+"how": "target",
+"exit_price": 4.014285714285715e-06,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.073338,
+"after_cost": 0.071338,
+"settled": "2026-12-20T05:29:51+00:00"
 },
 "preset:best:crypto|TAO/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|TAO/USDT|2026-12-18T04:00:00+00:00",
@@ -560,7 +656,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -575,7 +671,13 @@
 "clears": false
 },
 "target": 169.64285714285717,
-"stop": 154.57857142857142
+"stop": 154.57857142857142,
+"how": "target",
+"exit_price": 169.64285714285717,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.062925,
+"after_cost": 0.060925,
+"settled": "2026-12-20T05:29:51+00:00"
 },
 "preset:best:crypto|WLD/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|WLD/USDT|2026-12-18T04:00:00+00:00",
@@ -594,7 +696,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -609,7 +711,13 @@
 "clears": false
 },
 "target": 0.2502857142857143,
-"stop": 0.21700714285714287
+"stop": 0.21700714285714287,
+"how": "target",
+"exit_price": 0.2502857142857143,
+"exit_time": "2026-12-19T08:00:00+00:00",
+"ret": 0.097263,
+"after_cost": 0.095263,
+"settled": "2026-12-20T05:29:52+00:00"
 },
 "preset:best:crypto|DASH/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|DASH/USDT|2026-12-18T04:00:00+00:00",
@@ -628,7 +736,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -643,7 +751,13 @@
 "clears": false
 },
 "target": 29.527142857142856,
-"stop": 27.20642857142857
+"stop": 27.20642857142857,
+"how": "target",
+"exit_price": 29.527142857142856,
+"exit_time": "2026-12-20T00:00:00+00:00",
+"ret": 0.055295,
+"after_cost": 0.053295,
+"settled": "2026-12-20T05:29:52+00:00"
 },
 "preset:best:crypto|AVAX/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|AVAX/USDT|2026-12-18T04:00:00+00:00",
@@ -662,7 +776,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.0048531145322773936,
@@ -677,7 +791,13 @@
 "clears": false
 },
 "target": 6.180285714285715,
-"stop": 5.785357142857142
+"stop": 5.785357142857142,
+"how": "target",
+"exit_price": 6.180285714285715,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.044496,
+"after_cost": 0.042496,
+"settled": "2026-12-20T05:29:52+00:00"
 },
 "preset:best:crypto|LTC/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|LTC/USDT|2026-12-18T04:00:00+00:00",
@@ -696,7 +816,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -711,7 +831,13 @@
 "clears": false
 },
 "target": 43.38428571428571,
-"stop": 39.68785714285715
+"stop": 39.68785714285715,
+"how": "target",
+"exit_price": 43.38428571428571,
+"exit_time": "2026-12-19T08:00:00+00:00",
+"ret": 0.060222,
+"after_cost": 0.058222,
+"settled": "2026-12-20T05:29:53+00:00"
 },
 "preset:best:crypto|XLM/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|XLM/USDT|2026-12-18T04:00:00+00:00",
@@ -730,7 +856,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -745,7 +871,13 @@
 "clears": false
 },
 "target": 0.12424285714285714,
-"stop": 0.11592857142857142
+"stop": 0.11592857142857142,
+"how": "stop",
+"exit_price": 0.11592857142857142,
+"exit_time": "2026-12-18T12:00:00+00:00",
+"ret": -0.023348,
+"after_cost": -0.025348,
+"settled": "2026-12-20T05:29:53+00:00"
 },
 "preset:best:crypto|AAVE/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|AAVE/USDT|2026-12-18T04:00:00+00:00",
@@ -764,7 +896,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -779,7 +911,13 @@
 "clears": false
 },
 "target": 97.37,
-"stop": 89.79499999999999
+"stop": 89.79499999999999,
+"how": "target",
+"exit_price": 97.37,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.054701,
+"after_cost": 0.052701,
+"settled": "2026-12-20T05:29:53+00:00"
 },
 "preset:best:crypto|FIL/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|FIL/USDT|2026-12-18T04:00:00+00:00",
@@ -798,7 +936,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -813,7 +951,13 @@
 "clears": false
 },
 "target": 0.4654714285714286,
-"stop": 0.4178142857142857
+"stop": 0.4178142857142857,
+"how": "target",
+"exit_price": 0.4654714285714286,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.073257,
+"after_cost": 0.071257,
+"settled": "2026-12-20T05:29:54+00:00"
 },
 "preset:best:crypto|FET/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|FET/USDT|2026-12-18T04:00:00+00:00",
@@ -832,7 +976,7 @@
 "confidence": 5,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -847,7 +991,13 @@
 "clears": true
 },
 "target": 0.09748571428571429,
-"stop": 0.08805714285714286
+"stop": 0.08805714285714286,
+"how": "stop",
+"exit_price": 0.08805714285714286,
+"exit_time": "2026-12-18T16:00:00+00:00",
+"ret": -0.034461,
+"after_cost": -0.036461,
+"settled": "2026-12-20T05:29:54+00:00"
 },
 "preset:best:crypto|BCH/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|BCH/USDT|2026-12-18T04:00:00+00:00",
@@ -866,7 +1016,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -881,7 +1031,13 @@
 "clears": false
 },
 "target": 188.3857142857143,
-"stop": 175.65714285714287
+"stop": 175.65714285714287,
+"how": "stop",
+"exit_price": 175.65714285714287,
+"exit_time": "2026-12-18T12:00:00+00:00",
+"ret": -0.023585,
+"after_cost": -0.025585,
+"settled": "2026-12-20T05:29:55+00:00"
 },
 "preset:best:crypto|DOT/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:best:crypto|DOT/USDT|2026-12-18T04:00:00+00:00",
@@ -900,7 +1056,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:38:54+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -915,7 +1071,13 @@
 "clears": false
 },
 "target": 0.6148571428571428,
-"stop": 0.5625714285714285
+"stop": 0.5625714285714285,
+"how": "stop",
+"exit_price": 0.5625714285714285,
+"exit_time": "2026-12-18T12:00:00+00:00",
+"ret": -0.030049,
+"after_cost": -0.032049,
+"settled": "2026-12-20T05:29:55+00:00"
 },
 "preset:threeway:crypto|BTC/USDT|2026-12-18T00:00:00+00:00": {
 "id": "preset:threeway:crypto|BTC/USDT|2026-12-18T00:00:00+00:00",
@@ -1798,7 +1960,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -1813,7 +1975,13 @@
 "clears": false
 },
 "target": 47114.78,
-"stop": 43557.409999999996
+"stop": 43557.409999999996,
+"how": "target",
+"exit_price": 47114.78,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.053004,
+"after_cost": 0.051004,
+"settled": "2026-12-20T05:29:56+00:00"
 },
 "preset:quick:crypto|ETH/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|ETH/USDT|2026-12-18T04:00:00+00:00",
@@ -1832,7 +2000,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -1847,7 +2015,13 @@
 "clears": false
 },
 "target": 1513.2914285714285,
-"stop": 1386.1642857142856
+"stop": 1386.1642857142856,
+"how": "target",
+"exit_price": 1513.2914285714285,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.059327,
+"after_cost": 0.057327,
+"settled": "2026-12-20T05:29:56+00:00"
 },
 "preset:quick:crypto|ZEC/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|ZEC/USDT|2026-12-18T04:00:00+00:00",
@@ -1866,7 +2040,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -1881,7 +2055,13 @@
 "clears": false
 },
 "target": 697.8142857142858,
-"stop": 621.5928571428572
+"stop": 621.5928571428572,
+"how": "time",
+"exit_price": 663.2,
+"exit_time": "2026-12-20T04:00:00+00:00",
+"ret": 0.025039,
+"after_cost": 0.023039,
+"settled": "2026-12-20T05:29:56+00:00"
 },
 "preset:quick:crypto|SOL/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|SOL/USDT|2026-12-18T04:00:00+00:00",
@@ -1900,7 +2080,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -1915,7 +2095,13 @@
 "clears": false
 },
 "target": 58.49142857142857,
-"stop": 54.07928571428571
+"stop": 54.07928571428571,
+"how": "target",
+"exit_price": 58.49142857142857,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.052951,
+"after_cost": 0.050951,
+"settled": "2026-12-20T05:29:57+00:00"
 },
 "preset:quick:crypto|XRP/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|XRP/USDT|2026-12-18T04:00:00+00:00",
@@ -1934,7 +2120,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -1949,7 +2135,13 @@
 "clears": false
 },
 "target": 0.8019000000000001,
-"stop": 0.7491000000000001
+"stop": 0.7491000000000001,
+"how": "stop",
+"exit_price": 0.7491000000000001,
+"exit_time": "2026-12-18T16:00:00+00:00",
+"ret": -0.022956,
+"after_cost": -0.024956,
+"settled": "2026-12-20T05:29:57+00:00"
 },
 "preset:quick:crypto|BNB/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|BNB/USDT|2026-12-18T04:00:00+00:00",
@@ -1968,7 +2160,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -1983,7 +2175,13 @@
 "clears": false
 },
 "target": 451.26,
-"stop": 424.91999999999996
+"stop": 424.91999999999996,
+"how": "target",
+"exit_price": 451.26,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.040489,
+"after_cost": 0.038489,
+"settled": "2026-12-20T05:29:58+00:00"
 },
 "preset:quick:crypto|UNI/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|UNI/USDT|2026-12-18T04:00:00+00:00",
@@ -2002,7 +2200,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2017,7 +2215,13 @@
 "clears": false
 },
 "target": 4.218857142857143,
-"stop": 3.8785714285714286
+"stop": 3.8785714285714286,
+"how": "target",
+"exit_price": 4.218857142857143,
+"exit_time": "2026-12-18T20:00:00+00:00",
+"ret": 0.056828,
+"after_cost": 0.054828,
+"settled": "2026-12-20T05:29:58+00:00"
 },
 "preset:quick:crypto|NEAR/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|NEAR/USDT|2026-12-18T04:00:00+00:00",
@@ -2036,7 +2240,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2051,7 +2255,13 @@
 "clears": false
 },
 "target": 2.3871428571428575,
-"stop": 2.1814285714285715
+"stop": 2.1814285714285715,
+"how": "target",
+"exit_price": 2.3871428571428575,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.060952,
+"after_cost": 0.058952,
+"settled": "2026-12-20T05:29:58+00:00"
 },
 "preset:quick:crypto|DOGE/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|DOGE/USDT|2026-12-18T04:00:00+00:00",
@@ -2070,7 +2280,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2085,7 +2295,13 @@
 "clears": false
 },
 "target": 0.04828428571428571,
-"stop": 0.044587857142857144
+"stop": 0.044587857142857144,
+"how": "target",
+"exit_price": 0.04828428571428571,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.053782,
+"after_cost": 0.051782,
+"settled": "2026-12-20T05:29:59+00:00"
 },
 "preset:quick:crypto|SUI/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|SUI/USDT|2026-12-18T04:00:00+00:00",
@@ -2104,7 +2320,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2119,7 +2335,13 @@
 "clears": false
 },
 "target": 0.5953857142857143,
-"stop": 0.5489071428571429
+"stop": 0.5489071428571429,
+"how": "target",
+"exit_price": 0.5953857142857143,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.0549,
+"after_cost": 0.0529,
+"settled": "2026-12-20T05:29:59+00:00"
 },
 "preset:quick:crypto|ENA/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|ENA/USDT|2026-12-18T04:00:00+00:00",
@@ -2138,7 +2360,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2153,7 +2375,13 @@
 "clears": false
 },
 "target": 0.1258857142857143,
-"stop": 0.11255714285714287
+"stop": 0.11255714285714287,
+"how": "target",
+"exit_price": 0.1258857142857143,
+"exit_time": "2026-12-19T16:00:00+00:00",
+"ret": 0.075946,
+"after_cost": 0.073946,
+"settled": "2026-12-20T05:29:59+00:00"
 },
 "preset:quick:crypto|ARB/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|ARB/USDT|2026-12-18T04:00:00+00:00",
@@ -2172,7 +2400,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2187,7 +2415,13 @@
 "clears": false
 },
 "target": 0.11172857142857141,
-"stop": 0.10253571428571429
+"stop": 0.10253571428571429,
+"how": "target",
+"exit_price": 0.11172857142857141,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.058036,
+"after_cost": 0.056036,
+"settled": "2026-12-20T05:30:00+00:00"
 },
 "preset:quick:crypto|ADA/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|ADA/USDT|2026-12-18T04:00:00+00:00",
@@ -2206,7 +2440,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2221,7 +2455,13 @@
 "clears": false
 },
 "target": 0.13490000000000002,
-"stop": 0.1253
+"stop": 0.1253,
+"how": "stop",
+"exit_price": 0.1253,
+"exit_time": "2026-12-18T16:00:00+00:00",
+"ret": -0.024903,
+"after_cost": -0.026903,
+"settled": "2026-12-20T05:30:01+00:00"
 },
 "preset:quick:crypto|LINK/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|LINK/USDT|2026-12-18T04:00:00+00:00",
@@ -2240,7 +2480,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2255,7 +2495,13 @@
 "clears": false
 },
 "target": 7.9388571428571435,
-"stop": 7.345071428571428
+"stop": 7.345071428571428,
+"how": "target",
+"exit_price": 7.9388571428571435,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.05248,
+"after_cost": 0.05048,
+"settled": "2026-12-20T05:30:02+00:00"
 },
 "preset:quick:crypto|TRX/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|TRX/USDT|2026-12-18T04:00:00+00:00",
@@ -2274,7 +2520,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2289,7 +2535,13 @@
 "clears": false
 },
 "target": 0.28294285714285716,
-"stop": 0.27702857142857146
+"stop": 0.27702857142857146,
+"how": "target",
+"exit_price": 0.28294285714285716,
+"exit_time": "2026-12-19T12:00:00+00:00",
+"ret": 0.014132,
+"after_cost": 0.012132,
+"settled": "2026-12-20T05:30:03+00:00"
 },
 "preset:quick:crypto|PEPE/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|PEPE/USDT|2026-12-18T04:00:00+00:00",
@@ -2308,7 +2560,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2323,7 +2575,13 @@
 "clears": false
 },
 "target": 4.014285714285715e-06,
-"stop": 3.6028571428571427e-06
+"stop": 3.6028571428571427e-06,
+"how": "target",
+"exit_price": 4.014285714285715e-06,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.073338,
+"after_cost": 0.071338,
+"settled": "2026-12-20T05:30:03+00:00"
 },
 "preset:quick:crypto|TAO/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|TAO/USDT|2026-12-18T04:00:00+00:00",
@@ -2342,7 +2600,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2357,7 +2615,13 @@
 "clears": false
 },
 "target": 169.64285714285717,
-"stop": 154.57857142857142
+"stop": 154.57857142857142,
+"how": "target",
+"exit_price": 169.64285714285717,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.062925,
+"after_cost": 0.060925,
+"settled": "2026-12-20T05:30:04+00:00"
 },
 "preset:quick:crypto|WLD/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|WLD/USDT|2026-12-18T04:00:00+00:00",
@@ -2376,7 +2640,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.004831128372780665,
@@ -2391,7 +2655,13 @@
 "clears": false
 },
 "target": 0.2502857142857143,
-"stop": 0.21700714285714287
+"stop": 0.21700714285714287,
+"how": "target",
+"exit_price": 0.2502857142857143,
+"exit_time": "2026-12-19T08:00:00+00:00",
+"ret": 0.097263,
+"after_cost": 0.095263,
+"settled": "2026-12-20T05:30:04+00:00"
 },
 "preset:quick:crypto|DASH/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|DASH/USDT|2026-12-18T04:00:00+00:00",
@@ -2410,7 +2680,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2425,7 +2695,13 @@
 "clears": false
 },
 "target": 29.527142857142856,
-"stop": 27.20642857142857
+"stop": 27.20642857142857,
+"how": "target",
+"exit_price": 29.527142857142856,
+"exit_time": "2026-12-20T00:00:00+00:00",
+"ret": 0.055295,
+"after_cost": 0.053295,
+"settled": "2026-12-20T05:30:05+00:00"
 },
 "preset:quick:crypto|AVAX/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|AVAX/USDT|2026-12-18T04:00:00+00:00",
@@ -2444,7 +2720,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2459,7 +2735,13 @@
 "clears": false
 },
 "target": 6.180285714285715,
-"stop": 5.785357142857142
+"stop": 5.785357142857142,
+"how": "target",
+"exit_price": 6.180285714285715,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.044496,
+"after_cost": 0.042496,
+"settled": "2026-12-20T05:30:05+00:00"
 },
 "preset:quick:crypto|LTC/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|LTC/USDT|2026-12-18T04:00:00+00:00",
@@ -2478,7 +2760,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2493,7 +2775,13 @@
 "clears": false
 },
 "target": 43.38428571428571,
-"stop": 39.68785714285715
+"stop": 39.68785714285715,
+"how": "target",
+"exit_price": 43.38428571428571,
+"exit_time": "2026-12-19T08:00:00+00:00",
+"ret": 0.060222,
+"after_cost": 0.058222,
+"settled": "2026-12-20T05:30:05+00:00"
 },
 "preset:quick:crypto|XLM/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|XLM/USDT|2026-12-18T04:00:00+00:00",
@@ -2512,7 +2800,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2527,7 +2815,13 @@
 "clears": false
 },
 "target": 0.12424285714285714,
-"stop": 0.11592857142857142
+"stop": 0.11592857142857142,
+"how": "stop",
+"exit_price": 0.11592857142857142,
+"exit_time": "2026-12-18T12:00:00+00:00",
+"ret": -0.023348,
+"after_cost": -0.025348,
+"settled": "2026-12-20T05:30:06+00:00"
 },
 "preset:quick:crypto|AAVE/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|AAVE/USDT|2026-12-18T04:00:00+00:00",
@@ -2546,7 +2840,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2561,7 +2855,13 @@
 "clears": false
 },
 "target": 97.37,
-"stop": 89.79499999999999
+"stop": 89.79499999999999,
+"how": "target",
+"exit_price": 97.37,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.054701,
+"after_cost": 0.052701,
+"settled": "2026-12-20T05:30:06+00:00"
 },
 "preset:quick:crypto|FIL/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|FIL/USDT|2026-12-18T04:00:00+00:00",
@@ -2580,7 +2880,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.004831128372780665,
@@ -2595,7 +2895,13 @@
 "clears": false
 },
 "target": 0.4654714285714286,
-"stop": 0.4178142857142857
+"stop": 0.4178142857142857,
+"how": "target",
+"exit_price": 0.4654714285714286,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.073257,
+"after_cost": 0.071257,
+"settled": "2026-12-20T05:30:07+00:00"
 },
 "preset:quick:crypto|FET/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|FET/USDT|2026-12-18T04:00:00+00:00",
@@ -2614,7 +2920,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0037897001151809967,
@@ -2629,7 +2935,13 @@
 "clears": false
 },
 "target": 0.09748571428571429,
-"stop": 0.08805714285714286
+"stop": 0.08805714285714286,
+"how": "stop",
+"exit_price": 0.08805714285714286,
+"exit_time": "2026-12-18T16:00:00+00:00",
+"ret": -0.034461,
+"after_cost": -0.036461,
+"settled": "2026-12-20T05:30:07+00:00"
 },
 "preset:quick:crypto|BCH/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|BCH/USDT|2026-12-18T04:00:00+00:00",
@@ -2648,7 +2960,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2663,7 +2975,13 @@
 "clears": false
 },
 "target": 188.3857142857143,
-"stop": 175.65714285714287
+"stop": 175.65714285714287,
+"how": "stop",
+"exit_price": 175.65714285714287,
+"exit_time": "2026-12-18T12:00:00+00:00",
+"ret": -0.023585,
+"after_cost": -0.025585,
+"settled": "2026-12-20T05:30:08+00:00"
 },
 "preset:quick:crypto|DOT/USDT|2026-12-18T04:00:00+00:00": {
 "id": "preset:quick:crypto|DOT/USDT|2026-12-18T04:00:00+00:00",
@@ -2682,7 +3000,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:42:59+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.004801845944783087,
@@ -2697,7 +3015,13 @@
 "clears": false
 },
 "target": 0.6148571428571428,
-"stop": 0.5625714285714285
+"stop": 0.5625714285714285,
+"how": "stop",
+"exit_price": 0.5625714285714285,
+"exit_time": "2026-12-18T12:00:00+00:00",
+"ret": -0.030049,
+"after_cost": -0.032049,
+"settled": "2026-12-20T05:30:08+00:00"
 },
 "trial:short:crypto|BTC/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:short:crypto|BTC/USDT|2026-12-18T04:00:00+00:00",
@@ -3796,7 +4120,7 @@
 "confidence": 5,
 "call": "BUY",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -3812,7 +4136,13 @@
 "bar_used": false
 },
 "target": 47114.78,
-"stop": 43557.409999999996
+"stop": 43557.409999999996,
+"how": "target",
+"exit_price": 47114.78,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.053004,
+"after_cost": 0.051004,
+"settled": "2026-12-20T05:30:08+00:00"
 },
 "trial:loose:crypto|ETH/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|ETH/USDT|2026-12-18T04:00:00+00:00",
@@ -3831,7 +4161,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -3847,7 +4177,13 @@
 "bar_used": false
 },
 "target": 1513.2914285714285,
-"stop": 1386.1642857142856
+"stop": 1386.1642857142856,
+"how": "target",
+"exit_price": 1513.2914285714285,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.059327,
+"after_cost": 0.057327,
+"settled": "2026-12-20T05:30:09+00:00"
 },
 "trial:loose:crypto|ZEC/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|ZEC/USDT|2026-12-18T04:00:00+00:00",
@@ -3866,7 +4202,7 @@
 "confidence": 5,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -3882,7 +4218,13 @@
 "bar_used": false
 },
 "target": 697.8142857142858,
-"stop": 621.5928571428572
+"stop": 621.5928571428572,
+"how": "time",
+"exit_price": 663.2,
+"exit_time": "2026-12-20T04:00:00+00:00",
+"ret": 0.025039,
+"after_cost": 0.023039,
+"settled": "2026-12-20T05:30:09+00:00"
 },
 "trial:loose:crypto|SOL/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|SOL/USDT|2026-12-18T04:00:00+00:00",
@@ -3901,7 +4243,7 @@
 "confidence": 5,
 "call": "BUY",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -3917,7 +4259,13 @@
 "bar_used": false
 },
 "target": 58.49142857142857,
-"stop": 54.07928571428571
+"stop": 54.07928571428571,
+"how": "target",
+"exit_price": 58.49142857142857,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.052951,
+"after_cost": 0.050951,
+"settled": "2026-12-20T05:30:09+00:00"
 },
 "trial:loose:crypto|XRP/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|XRP/USDT|2026-12-18T04:00:00+00:00",
@@ -3936,7 +4284,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -3952,7 +4300,13 @@
 "bar_used": false
 },
 "target": 0.8019000000000001,
-"stop": 0.7491000000000001
+"stop": 0.7491000000000001,
+"how": "stop",
+"exit_price": 0.7491000000000001,
+"exit_time": "2026-12-18T16:00:00+00:00",
+"ret": -0.022956,
+"after_cost": -0.024956,
+"settled": "2026-12-20T05:30:10+00:00"
 },
 "trial:loose:crypto|BNB/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|BNB/USDT|2026-12-18T04:00:00+00:00",
@@ -3971,7 +4325,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -3987,7 +4341,13 @@
 "bar_used": false
 },
 "target": 451.26,
-"stop": 424.91999999999996
+"stop": 424.91999999999996,
+"how": "target",
+"exit_price": 451.26,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.040489,
+"after_cost": 0.038489,
+"settled": "2026-12-20T05:30:10+00:00"
 },
 "trial:loose:crypto|UNI/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|UNI/USDT|2026-12-18T04:00:00+00:00",
@@ -4006,7 +4366,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -4022,7 +4382,13 @@
 "bar_used": false
 },
 "target": 4.218857142857143,
-"stop": 3.8785714285714286
+"stop": 3.8785714285714286,
+"how": "target",
+"exit_price": 4.218857142857143,
+"exit_time": "2026-12-18T20:00:00+00:00",
+"ret": 0.056828,
+"after_cost": 0.054828,
+"settled": "2026-12-20T05:30:11+00:00"
 },
 "trial:loose:crypto|NEAR/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|NEAR/USDT|2026-12-18T04:00:00+00:00",
@@ -4041,7 +4407,7 @@
 "confidence": 5,
 "call": "BUY",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -4057,7 +4423,13 @@
 "bar_used": false
 },
 "target": 2.3871428571428575,
-"stop": 2.1814285714285715
+"stop": 2.1814285714285715,
+"how": "target",
+"exit_price": 2.3871428571428575,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.060952,
+"after_cost": 0.058952,
+"settled": "2026-12-20T05:30:11+00:00"
 },
 "trial:loose:crypto|DOGE/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|DOGE/USDT|2026-12-18T04:00:00+00:00",
@@ -4076,7 +4448,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -4092,7 +4464,13 @@
 "bar_used": false
 },
 "target": 0.04828428571428571,
-"stop": 0.044587857142857144
+"stop": 0.044587857142857144,
+"how": "target",
+"exit_price": 0.04828428571428571,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.053782,
+"after_cost": 0.051782,
+"settled": "2026-12-20T05:30:11+00:00"
 },
 "trial:loose:crypto|SUI/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|SUI/USDT|2026-12-18T04:00:00+00:00",
@@ -4111,7 +4489,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -4127,7 +4505,13 @@
 "bar_used": false
 },
 "target": 0.5953857142857143,
-"stop": 0.5489071428571429
+"stop": 0.5489071428571429,
+"how": "target",
+"exit_price": 0.5953857142857143,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.0549,
+"after_cost": 0.0529,
+"settled": "2026-12-20T05:30:12+00:00"
 },
 "trial:loose:crypto|ENA/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|ENA/USDT|2026-12-18T04:00:00+00:00",
@@ -4146,7 +4530,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -4162,7 +4546,13 @@
 "bar_used": false
 },
 "target": 0.1258857142857143,
-"stop": 0.11255714285714287
+"stop": 0.11255714285714287,
+"how": "target",
+"exit_price": 0.1258857142857143,
+"exit_time": "2026-12-19T16:00:00+00:00",
+"ret": 0.075946,
+"after_cost": 0.073946,
+"settled": "2026-12-20T05:30:12+00:00"
 },
 "trial:loose:crypto|ARB/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|ARB/USDT|2026-12-18T04:00:00+00:00",
@@ -4181,7 +4571,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -4197,7 +4587,13 @@
 "bar_used": false
 },
 "target": 0.11172857142857141,
-"stop": 0.10253571428571429
+"stop": 0.10253571428571429,
+"how": "target",
+"exit_price": 0.11172857142857141,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.058036,
+"after_cost": 0.056036,
+"settled": "2026-12-20T05:30:13+00:00"
 },
 "trial:loose:crypto|ADA/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|ADA/USDT|2026-12-18T04:00:00+00:00",
@@ -4216,7 +4612,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -4232,7 +4628,13 @@
 "bar_used": false
 },
 "target": 0.13490000000000002,
-"stop": 0.1253
+"stop": 0.1253,
+"how": "stop",
+"exit_price": 0.1253,
+"exit_time": "2026-12-18T16:00:00+00:00",
+"ret": -0.024903,
+"after_cost": -0.026903,
+"settled": "2026-12-20T05:30:13+00:00"
 },
 "trial:loose:crypto|LINK/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|LINK/USDT|2026-12-18T04:00:00+00:00",
@@ -4251,7 +4653,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -4267,7 +4669,13 @@
 "bar_used": false
 },
 "target": 7.9388571428571435,
-"stop": 7.345071428571428
+"stop": 7.345071428571428,
+"how": "target",
+"exit_price": 7.9388571428571435,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.05248,
+"after_cost": 0.05048,
+"settled": "2026-12-20T05:30:13+00:00"
 },
 "trial:loose:crypto|TRX/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|TRX/USDT|2026-12-18T04:00:00+00:00",
@@ -4286,7 +4694,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -4302,7 +4710,13 @@
 "bar_used": false
 },
 "target": 0.28294285714285716,
-"stop": 0.27702857142857146
+"stop": 0.27702857142857146,
+"how": "target",
+"exit_price": 0.28294285714285716,
+"exit_time": "2026-12-19T12:00:00+00:00",
+"ret": 0.014132,
+"after_cost": 0.012132,
+"settled": "2026-12-20T05:30:14+00:00"
 },
 "trial:loose:crypto|PEPE/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|PEPE/USDT|2026-12-18T04:00:00+00:00",
@@ -4321,7 +4735,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -4337,7 +4751,13 @@
 "bar_used": false
 },
 "target": 4.014285714285715e-06,
-"stop": 3.6028571428571427e-06
+"stop": 3.6028571428571427e-06,
+"how": "target",
+"exit_price": 4.014285714285715e-06,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.073338,
+"after_cost": 0.071338,
+"settled": "2026-12-20T05:30:14+00:00"
 },
 "trial:loose:crypto|TAO/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|TAO/USDT|2026-12-18T04:00:00+00:00",
@@ -4356,7 +4776,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -4372,7 +4792,13 @@
 "bar_used": false
 },
 "target": 169.64285714285717,
-"stop": 154.57857142857142
+"stop": 154.57857142857142,
+"how": "target",
+"exit_price": 169.64285714285717,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.062925,
+"after_cost": 0.060925,
+"settled": "2026-12-20T05:30:15+00:00"
 },
 "trial:loose:crypto|WLD/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|WLD/USDT|2026-12-18T04:00:00+00:00",
@@ -4391,7 +4817,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -4407,7 +4833,13 @@
 "bar_used": false
 },
 "target": 0.2502857142857143,
-"stop": 0.21700714285714287
+"stop": 0.21700714285714287,
+"how": "target",
+"exit_price": 0.2502857142857143,
+"exit_time": "2026-12-19T08:00:00+00:00",
+"ret": 0.097263,
+"after_cost": 0.095263,
+"settled": "2026-12-20T05:30:15+00:00"
 },
 "trial:loose:crypto|DASH/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|DASH/USDT|2026-12-18T04:00:00+00:00",
@@ -4426,7 +4858,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -4442,7 +4874,13 @@
 "bar_used": false
 },
 "target": 29.527142857142856,
-"stop": 27.20642857142857
+"stop": 27.20642857142857,
+"how": "target",
+"exit_price": 29.527142857142856,
+"exit_time": "2026-12-20T00:00:00+00:00",
+"ret": 0.055295,
+"after_cost": 0.053295,
+"settled": "2026-12-20T05:30:15+00:00"
 },
 "trial:loose:crypto|AVAX/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|AVAX/USDT|2026-12-18T04:00:00+00:00",
@@ -4461,7 +4899,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.0048531145322773936,
@@ -4477,7 +4915,13 @@
 "bar_used": false
 },
 "target": 6.180285714285715,
-"stop": 5.785357142857142
+"stop": 5.785357142857142,
+"how": "target",
+"exit_price": 6.180285714285715,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.044496,
+"after_cost": 0.042496,
+"settled": "2026-12-20T05:30:16+00:00"
 },
 "trial:loose:crypto|LTC/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|LTC/USDT|2026-12-18T04:00:00+00:00",
@@ -4496,7 +4940,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -4512,7 +4956,13 @@
 "bar_used": false
 },
 "target": 43.38428571428571,
-"stop": 39.68785714285715
+"stop": 39.68785714285715,
+"how": "target",
+"exit_price": 43.38428571428571,
+"exit_time": "2026-12-19T08:00:00+00:00",
+"ret": 0.060222,
+"after_cost": 0.058222,
+"settled": "2026-12-20T05:30:16+00:00"
 },
 "trial:loose:crypto|XLM/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|XLM/USDT|2026-12-18T04:00:00+00:00",
@@ -4531,7 +4981,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -4547,7 +4997,13 @@
 "bar_used": false
 },
 "target": 0.12424285714285714,
-"stop": 0.11592857142857142
+"stop": 0.11592857142857142,
+"how": "stop",
+"exit_price": 0.11592857142857142,
+"exit_time": "2026-12-18T12:00:00+00:00",
+"ret": -0.023348,
+"after_cost": -0.025348,
+"settled": "2026-12-20T05:30:17+00:00"
 },
 "trial:loose:crypto|AAVE/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|AAVE/USDT|2026-12-18T04:00:00+00:00",
@@ -4566,7 +5022,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -4582,7 +5038,13 @@
 "bar_used": false
 },
 "target": 97.37,
-"stop": 89.79499999999999
+"stop": 89.79499999999999,
+"how": "target",
+"exit_price": 97.37,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.054701,
+"after_cost": 0.052701,
+"settled": "2026-12-20T05:30:17+00:00"
 },
 "trial:loose:crypto|FIL/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|FIL/USDT|2026-12-18T04:00:00+00:00",
@@ -4601,7 +5063,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -4617,7 +5079,13 @@
 "bar_used": false
 },
 "target": 0.4654714285714286,
-"stop": 0.4178142857142857
+"stop": 0.4178142857142857,
+"how": "target",
+"exit_price": 0.4654714285714286,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.073257,
+"after_cost": 0.071257,
+"settled": "2026-12-20T05:30:17+00:00"
 },
 "trial:loose:crypto|FET/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|FET/USDT|2026-12-18T04:00:00+00:00",
@@ -4636,7 +5104,7 @@
 "confidence": 5,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -4652,7 +5120,13 @@
 "bar_used": false
 },
 "target": 0.09748571428571429,
-"stop": 0.08805714285714286
+"stop": 0.08805714285714286,
+"how": "stop",
+"exit_price": 0.08805714285714286,
+"exit_time": "2026-12-18T16:00:00+00:00",
+"ret": -0.034461,
+"after_cost": -0.036461,
+"settled": "2026-12-20T05:30:18+00:00"
 },
 "trial:loose:crypto|BCH/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|BCH/USDT|2026-12-18T04:00:00+00:00",
@@ -4671,7 +5145,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -4687,7 +5161,13 @@
 "bar_used": false
 },
 "target": 188.3857142857143,
-"stop": 175.65714285714287
+"stop": 175.65714285714287,
+"how": "stop",
+"exit_price": 175.65714285714287,
+"exit_time": "2026-12-18T12:00:00+00:00",
+"ret": -0.023585,
+"after_cost": -0.025585,
+"settled": "2026-12-20T05:30:18+00:00"
 },
 "trial:loose:crypto|DOT/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:loose:crypto|DOT/USDT|2026-12-18T04:00:00+00:00",
@@ -4706,7 +5186,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:45:24+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -4722,7 +5202,13 @@
 "bar_used": false
 },
 "target": 0.6148571428571428,
-"stop": 0.5625714285714285
+"stop": 0.5625714285714285,
+"how": "stop",
+"exit_price": 0.5625714285714285,
+"exit_time": "2026-12-18T12:00:00+00:00",
+"ret": -0.030049,
+"after_cost": -0.032049,
+"settled": "2026-12-20T05:30:19+00:00"
 },
 "trial:trend:crypto|BTC/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|BTC/USDT|2026-12-18T04:00:00+00:00",
@@ -4741,7 +5227,7 @@
 "confidence": 5,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -4757,7 +5243,13 @@
 "trend": false
 },
 "target": 47114.78,
-"stop": 43557.409999999996
+"stop": 43557.409999999996,
+"how": "target",
+"exit_price": 47114.78,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.053004,
+"after_cost": 0.051004,
+"settled": "2026-12-20T05:30:19+00:00"
 },
 "trial:trend:crypto|ETH/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|ETH/USDT|2026-12-18T04:00:00+00:00",
@@ -4776,7 +5268,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -4792,7 +5284,13 @@
 "trend": false
 },
 "target": 1513.2914285714285,
-"stop": 1386.1642857142856
+"stop": 1386.1642857142856,
+"how": "target",
+"exit_price": 1513.2914285714285,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.059327,
+"after_cost": 0.057327,
+"settled": "2026-12-20T05:30:19+00:00"
 },
 "trial:trend:crypto|ZEC/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|ZEC/USDT|2026-12-18T04:00:00+00:00",
@@ -4811,7 +5309,7 @@
 "confidence": 5,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -4827,7 +5325,13 @@
 "trend": false
 },
 "target": 697.8142857142858,
-"stop": 621.5928571428572
+"stop": 621.5928571428572,
+"how": "time",
+"exit_price": 663.2,
+"exit_time": "2026-12-20T04:00:00+00:00",
+"ret": 0.025039,
+"after_cost": 0.023039,
+"settled": "2026-12-20T05:30:20+00:00"
 },
 "trial:trend:crypto|SOL/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|SOL/USDT|2026-12-18T04:00:00+00:00",
@@ -4846,7 +5350,7 @@
 "confidence": 5,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -4862,7 +5366,13 @@
 "trend": false
 },
 "target": 58.49142857142857,
-"stop": 54.07928571428571
+"stop": 54.07928571428571,
+"how": "target",
+"exit_price": 58.49142857142857,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.052951,
+"after_cost": 0.050951,
+"settled": "2026-12-20T05:30:20+00:00"
 },
 "trial:trend:crypto|XRP/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|XRP/USDT|2026-12-18T04:00:00+00:00",
@@ -4881,7 +5391,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -4897,7 +5407,13 @@
 "trend": true
 },
 "target": 0.8019000000000001,
-"stop": 0.7491000000000001
+"stop": 0.7491000000000001,
+"how": "stop",
+"exit_price": 0.7491000000000001,
+"exit_time": "2026-12-18T16:00:00+00:00",
+"ret": -0.022956,
+"after_cost": -0.024956,
+"settled": "2026-12-20T05:30:21+00:00"
 },
 "trial:trend:crypto|BNB/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|BNB/USDT|2026-12-18T04:00:00+00:00",
@@ -4916,7 +5432,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -4932,7 +5448,13 @@
 "trend": false
 },
 "target": 451.26,
-"stop": 424.91999999999996
+"stop": 424.91999999999996,
+"how": "target",
+"exit_price": 451.26,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.040489,
+"after_cost": 0.038489,
+"settled": "2026-12-20T05:30:21+00:00"
 },
 "trial:trend:crypto|UNI/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|UNI/USDT|2026-12-18T04:00:00+00:00",
@@ -4951,7 +5473,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -4967,7 +5489,13 @@
 "trend": false
 },
 "target": 4.218857142857143,
-"stop": 3.8785714285714286
+"stop": 3.8785714285714286,
+"how": "target",
+"exit_price": 4.218857142857143,
+"exit_time": "2026-12-18T20:00:00+00:00",
+"ret": 0.056828,
+"after_cost": 0.054828,
+"settled": "2026-12-20T05:30:22+00:00"
 },
 "trial:trend:crypto|NEAR/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|NEAR/USDT|2026-12-18T04:00:00+00:00",
@@ -4986,7 +5514,7 @@
 "confidence": 5,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -5002,7 +5530,13 @@
 "trend": false
 },
 "target": 2.3871428571428575,
-"stop": 2.1814285714285715
+"stop": 2.1814285714285715,
+"how": "target",
+"exit_price": 2.3871428571428575,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.060952,
+"after_cost": 0.058952,
+"settled": "2026-12-20T05:30:22+00:00"
 },
 "trial:trend:crypto|DOGE/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|DOGE/USDT|2026-12-18T04:00:00+00:00",
@@ -5021,7 +5555,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -5037,7 +5571,13 @@
 "trend": false
 },
 "target": 0.04828428571428571,
-"stop": 0.044587857142857144
+"stop": 0.044587857142857144,
+"how": "target",
+"exit_price": 0.04828428571428571,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.053782,
+"after_cost": 0.051782,
+"settled": "2026-12-20T05:30:22+00:00"
 },
 "trial:trend:crypto|SUI/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|SUI/USDT|2026-12-18T04:00:00+00:00",
@@ -5056,7 +5596,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -5072,7 +5612,13 @@
 "trend": true
 },
 "target": 0.5953857142857143,
-"stop": 0.5489071428571429
+"stop": 0.5489071428571429,
+"how": "target",
+"exit_price": 0.5953857142857143,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.0549,
+"after_cost": 0.0529,
+"settled": "2026-12-20T05:30:23+00:00"
 },
 "trial:trend:crypto|ENA/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|ENA/USDT|2026-12-18T04:00:00+00:00",
@@ -5091,7 +5637,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -5107,7 +5653,13 @@
 "trend": true
 },
 "target": 0.1258857142857143,
-"stop": 0.11255714285714287
+"stop": 0.11255714285714287,
+"how": "target",
+"exit_price": 0.1258857142857143,
+"exit_time": "2026-12-19T16:00:00+00:00",
+"ret": 0.075946,
+"after_cost": 0.073946,
+"settled": "2026-12-20T05:30:23+00:00"
 },
 "trial:trend:crypto|ARB/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|ARB/USDT|2026-12-18T04:00:00+00:00",
@@ -5126,7 +5678,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -5142,7 +5694,13 @@
 "trend": true
 },
 "target": 0.11172857142857141,
-"stop": 0.10253571428571429
+"stop": 0.10253571428571429,
+"how": "target",
+"exit_price": 0.11172857142857141,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.058036,
+"after_cost": 0.056036,
+"settled": "2026-12-20T05:30:23+00:00"
 },
 "trial:trend:crypto|ADA/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|ADA/USDT|2026-12-18T04:00:00+00:00",
@@ -5161,7 +5719,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -5177,7 +5735,13 @@
 "trend": true
 },
 "target": 0.13490000000000002,
-"stop": 0.1253
+"stop": 0.1253,
+"how": "stop",
+"exit_price": 0.1253,
+"exit_time": "2026-12-18T16:00:00+00:00",
+"ret": -0.024903,
+"after_cost": -0.026903,
+"settled": "2026-12-20T05:30:24+00:00"
 },
 "trial:trend:crypto|LINK/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|LINK/USDT|2026-12-18T04:00:00+00:00",
@@ -5196,7 +5760,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -5212,7 +5776,13 @@
 "trend": true
 },
 "target": 7.9388571428571435,
-"stop": 7.345071428571428
+"stop": 7.345071428571428,
+"how": "target",
+"exit_price": 7.9388571428571435,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.05248,
+"after_cost": 0.05048,
+"settled": "2026-12-20T05:30:24+00:00"
 },
 "trial:trend:crypto|TRX/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|TRX/USDT|2026-12-18T04:00:00+00:00",
@@ -5231,7 +5801,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -5247,7 +5817,13 @@
 "trend": false
 },
 "target": 0.28294285714285716,
-"stop": 0.27702857142857146
+"stop": 0.27702857142857146,
+"how": "target",
+"exit_price": 0.28294285714285716,
+"exit_time": "2026-12-19T12:00:00+00:00",
+"ret": 0.014132,
+"after_cost": 0.012132,
+"settled": "2026-12-20T05:30:25+00:00"
 },
 "trial:trend:crypto|PEPE/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|PEPE/USDT|2026-12-18T04:00:00+00:00",
@@ -5266,7 +5842,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -5282,7 +5858,13 @@
 "trend": true
 },
 "target": 4.014285714285715e-06,
-"stop": 3.6028571428571427e-06
+"stop": 3.6028571428571427e-06,
+"how": "target",
+"exit_price": 4.014285714285715e-06,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.073338,
+"after_cost": 0.071338,
+"settled": "2026-12-20T05:30:25+00:00"
 },
 "trial:trend:crypto|TAO/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|TAO/USDT|2026-12-18T04:00:00+00:00",
@@ -5301,7 +5883,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -5317,7 +5899,13 @@
 "trend": true
 },
 "target": 169.64285714285717,
-"stop": 154.57857142857142
+"stop": 154.57857142857142,
+"how": "target",
+"exit_price": 169.64285714285717,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.062925,
+"after_cost": 0.060925,
+"settled": "2026-12-20T05:30:25+00:00"
 },
 "trial:trend:crypto|WLD/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|WLD/USDT|2026-12-18T04:00:00+00:00",
@@ -5336,7 +5924,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -5352,7 +5940,13 @@
 "trend": true
 },
 "target": 0.2502857142857143,
-"stop": 0.21700714285714287
+"stop": 0.21700714285714287,
+"how": "target",
+"exit_price": 0.2502857142857143,
+"exit_time": "2026-12-19T08:00:00+00:00",
+"ret": 0.097263,
+"after_cost": 0.095263,
+"settled": "2026-12-20T05:30:26+00:00"
 },
 "trial:trend:crypto|DASH/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|DASH/USDT|2026-12-18T04:00:00+00:00",
@@ -5371,7 +5965,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": -0.0021704685931891515,
@@ -5387,7 +5981,13 @@
 "trend": true
 },
 "target": 29.527142857142856,
-"stop": 27.20642857142857
+"stop": 27.20642857142857,
+"how": "target",
+"exit_price": 29.527142857142856,
+"exit_time": "2026-12-20T00:00:00+00:00",
+"ret": 0.055295,
+"after_cost": 0.053295,
+"settled": "2026-12-20T05:30:26+00:00"
 },
 "trial:trend:crypto|AVAX/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|AVAX/USDT|2026-12-18T04:00:00+00:00",
@@ -5406,7 +6006,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": -0.0048531145322773936,
@@ -5422,7 +6022,13 @@
 "trend": true
 },
 "target": 6.180285714285715,
-"stop": 5.785357142857142
+"stop": 5.785357142857142,
+"how": "target",
+"exit_price": 6.180285714285715,
+"exit_time": "2026-12-19T04:00:00+00:00",
+"ret": 0.044496,
+"after_cost": 0.042496,
+"settled": "2026-12-20T05:30:27+00:00"
 },
 "trial:trend:crypto|LTC/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|LTC/USDT|2026-12-18T04:00:00+00:00",
@@ -5441,7 +6047,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -5457,7 +6063,13 @@
 "trend": true
 },
 "target": 43.38428571428571,
-"stop": 39.68785714285715
+"stop": 39.68785714285715,
+"how": "target",
+"exit_price": 43.38428571428571,
+"exit_time": "2026-12-19T08:00:00+00:00",
+"ret": 0.060222,
+"after_cost": 0.058222,
+"settled": "2026-12-20T05:30:27+00:00"
 },
 "trial:trend:crypto|XLM/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|XLM/USDT|2026-12-18T04:00:00+00:00",
@@ -5476,7 +6088,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -5492,7 +6104,13 @@
 "trend": true
 },
 "target": 0.12424285714285714,
-"stop": 0.11592857142857142
+"stop": 0.11592857142857142,
+"how": "stop",
+"exit_price": 0.11592857142857142,
+"exit_time": "2026-12-18T12:00:00+00:00",
+"ret": -0.023348,
+"after_cost": -0.025348,
+"settled": "2026-12-20T05:30:27+00:00"
 },
 "trial:trend:crypto|AAVE/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|AAVE/USDT|2026-12-18T04:00:00+00:00",
@@ -5511,7 +6129,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": -0.003343732067098746,
@@ -5527,7 +6145,13 @@
 "trend": true
 },
 "target": 97.37,
-"stop": 89.79499999999999
+"stop": 89.79499999999999,
+"how": "target",
+"exit_price": 97.37,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.054701,
+"after_cost": 0.052701,
+"settled": "2026-12-20T05:30:28+00:00"
 },
 "trial:trend:crypto|FIL/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|FIL/USDT|2026-12-18T04:00:00+00:00",
@@ -5546,7 +6170,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -5562,7 +6186,13 @@
 "trend": false
 },
 "target": 0.4654714285714286,
-"stop": 0.4178142857142857
+"stop": 0.4178142857142857,
+"how": "target",
+"exit_price": 0.4654714285714286,
+"exit_time": "2026-12-19T00:00:00+00:00",
+"ret": 0.073257,
+"after_cost": 0.071257,
+"settled": "2026-12-20T05:30:28+00:00"
 },
 "trial:trend:crypto|FET/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|FET/USDT|2026-12-18T04:00:00+00:00",
@@ -5581,7 +6211,7 @@
 "confidence": 5,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.0008092079536143205,
@@ -5597,7 +6227,13 @@
 "trend": true
 },
 "target": 0.09748571428571429,
-"stop": 0.08805714285714286
+"stop": 0.08805714285714286,
+"how": "stop",
+"exit_price": 0.08805714285714286,
+"exit_time": "2026-12-18T16:00:00+00:00",
+"ret": -0.034461,
+"after_cost": -0.036461,
+"settled": "2026-12-20T05:30:29+00:00"
 },
 "trial:trend:crypto|BCH/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|BCH/USDT|2026-12-18T04:00:00+00:00",
@@ -5616,7 +6252,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -5632,7 +6268,13 @@
 "trend": false
 },
 "target": 188.3857142857143,
-"stop": 175.65714285714287
+"stop": 175.65714285714287,
+"how": "stop",
+"exit_price": 175.65714285714287,
+"exit_time": "2026-12-18T12:00:00+00:00",
+"ret": -0.023585,
+"after_cost": -0.025585,
+"settled": "2026-12-20T05:30:29+00:00"
 },
 "trial:trend:crypto|DOT/USDT|2026-12-18T04:00:00+00:00": {
 "id": "trial:trend:crypto|DOT/USDT|2026-12-18T04:00:00+00:00",
@@ -5651,7 +6293,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-12-18T05:46:19+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": -0.0025240283930628555,
@@ -5667,7 +6309,13 @@
 "trend": true
 },
 "target": 0.6148571428571428,
-"stop": 0.5625714285714285
+"stop": 0.5625714285714285,
+"how": "stop",
+"exit_price": 0.5625714285714285,
+"exit_time": "2026-12-18T12:00:00+00:00",
+"ret": -0.030049,
+"after_cost": -0.032049,
+"settled": "2026-12-20T05:30:29+00:00"
 },
 "preset:best:crypto|BTC/USDT|2026-12-18T12:00:00+00:00": {
 "id": "preset:best:crypto|BTC/USDT|2026-12-18T12:00:00+00:00",
@@ -21213,6 +21861,646 @@
 "score": 0.1869,
 "top_third": false,
 "rank": 17,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|SPY|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|SPY|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "SPY",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 727.39,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.2499,
+"expected": 0.011828690945778443,
+"confidence": 4,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 4,
+"expected": 0.011828690945778443,
+"score": 0.2499,
+"top_third": false,
+"rank": 14,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|QQQ|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|QQQ|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "QQQ",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 677.9,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.4163,
+"expected": 0.01771713702684016,
+"confidence": 5,
+"call": "BUY",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 5,
+"expected": 0.01771713702684016,
+"score": 0.4163,
+"top_third": true,
+"rank": 5,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|IWM|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|IWM|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "IWM",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 266.81,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.3635,
+"expected": 0.01771713702684016,
+"confidence": 5,
+"call": "BUY",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 5,
+"expected": 0.01771713702684016,
+"score": 0.3635,
+"top_third": true,
+"rank": 6,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|AAPL|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|AAPL|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "AAPL",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 337.76,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.282,
+"expected": 0.011828690945778443,
+"confidence": 4,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 4,
+"expected": 0.011828690945778443,
+"score": 0.282,
+"top_third": false,
+"rank": 10,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|MSFT|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|MSFT|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "MSFT",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 452.15,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.2673,
+"expected": 0.011828690945778443,
+"confidence": 4,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 4,
+"expected": 0.011828690945778443,
+"score": 0.2673,
+"top_third": false,
+"rank": 11,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|NVDA|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|NVDA|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "NVDA",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 141.22,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.6197,
+"expected": 0.01771713702684016,
+"confidence": 5,
+"call": "BUY",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 5,
+"expected": 0.01771713702684016,
+"score": 0.6197,
+"top_third": true,
+"rank": 1,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|AMZN|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|AMZN|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "AMZN",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 264.38,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.2587,
+"expected": 0.011828690945778443,
+"confidence": 4,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 4,
+"expected": 0.011828690945778443,
+"score": 0.2587,
+"top_third": false,
+"rank": 13,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|GOOGL|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|GOOGL|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "GOOGL",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 282.49,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.5114,
+"expected": 0.01771713702684016,
+"confidence": 5,
+"call": "BUY",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 5,
+"expected": 0.01771713702684016,
+"score": 0.5114,
+"top_third": true,
+"rank": 2,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|META|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|META|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "META",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 712.46,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.1973,
+"expected": 0.011828690945778443,
+"confidence": 4,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 4,
+"expected": 0.011828690945778443,
+"score": 0.1973,
+"top_third": false,
+"rank": 16,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": false,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|TSLA|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|TSLA|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "TSLA",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 393.33,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.3252,
+"expected": 0.011828690945778443,
+"confidence": 4,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 4,
+"expected": 0.011828690945778443,
+"score": 0.3252,
+"top_third": false,
+"rank": 8,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|JPM|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|JPM|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "JPM",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 304.23,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.2642,
+"expected": 0.011828690945778443,
+"confidence": 4,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 4,
+"expected": 0.011828690945778443,
+"score": 0.2642,
+"top_third": false,
+"rank": 12,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|V|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|V|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "V",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 428.21,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.2286,
+"expected": 0.011828690945778443,
+"confidence": 4,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 4,
+"expected": 0.011828690945778443,
+"score": 0.2286,
+"top_third": false,
+"rank": 15,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|XOM|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|XOM|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "XOM",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 154.31,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.2824,
+"expected": 0.011828690945778443,
+"confidence": 4,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 4,
+"expected": 0.011828690945778443,
+"score": 0.2824,
+"top_third": false,
+"rank": 9,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|UNH|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|UNH|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "UNH",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 347.28,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.4228,
+"expected": 0.01771713702684016,
+"confidence": 5,
+"call": "BUY",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 5,
+"expected": 0.01771713702684016,
+"score": 0.4228,
+"top_third": true,
+"rank": 4,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|JNJ|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|JNJ|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "JNJ",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 254.11,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.0414,
+"expected": 0.017644515581672713,
+"confidence": 2,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 2,
+"expected": 0.017644515581672713,
+"score": 0.0414,
+"top_third": false,
+"rank": 20,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|WMT|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|WMT|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "WMT",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 121.78,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.1916,
+"expected": 0.011092102473880077,
+"confidence": 3,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 3,
+"expected": 0.011092102473880077,
+"score": 0.1916,
+"top_third": false,
+"rank": 17,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|HD|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|HD|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "HD",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 332.2,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.3532,
+"expected": 0.01771713702684016,
+"confidence": 5,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 5,
+"expected": 0.01771713702684016,
+"score": 0.3532,
+"top_third": false,
+"rank": 7,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|KO|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|KO|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "KO",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 93.38,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.172,
+"expected": 0.011092102473880077,
+"confidence": 3,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 3,
+"expected": 0.011092102473880077,
+"score": 0.172,
+"top_third": false,
+"rank": 19,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|BAC|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|BAC|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "BAC",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 46.56,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.4321,
+"expected": 0.01771713702684016,
+"confidence": 5,
+"call": "BUY",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 5,
+"expected": 0.01771713702684016,
+"score": 0.4321,
+"top_third": true,
+"rank": 3,
+"of": 20,
+"bar": 0.0,
+"likely": true,
+"filters": true,
+"floor": 0.0,
+"clears": true
+}
+},
+"rot:equity:1d:three-way:24:LogReg.enet|COST|2026-12-18T21:00:00+00:00": {
+"id": "rot:equity:1d:three-way:24:LogReg.enet|COST|2026-12-18T21:00:00+00:00",
+"config": "rot:equity:1d:three-way:24:LogReg.enet",
+"market": "equity",
+"frame": "1d",
+"symbol": "COST",
+"entry_time": "2026-12-18T21:00:00+00:00",
+"entry_price": 1041.02,
+"horizon_bars": 24,
+"due": "2027-01-21T21:00:00+00:00",
+"outcome": "three-way",
+"model": "LogReg.enet",
+"score": 0.1744,
+"expected": 0.011092102473880077,
+"confidence": 3,
+"call": "NO TRADE",
+"issued": "2026-12-20T05:28:39+00:00",
+"status": "open",
+"why": {
+"group": 3,
+"expected": 0.011092102473880077,
+"score": 0.1744,
+"top_third": false,
+"rank": 18,
 "of": 20,
 "bar": 0.0,
 "likely": true,
