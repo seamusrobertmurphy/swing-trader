@@ -22144,7 +22144,7 @@
 "confidence": 5,
 "call": "BUY",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.02103686842285288,
@@ -22157,7 +22157,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 728.7,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.005106,
+"after_cost": -0.006106,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|QQQ|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|QQQ|2026-11-17T21:00:00+00:00",
@@ -22176,7 +22182,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": 0.018502558589815355,
@@ -22189,7 +22195,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 669.19,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": 0.018632,
+"after_cost": 0.017632,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|IWM|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|IWM|2026-11-17T21:00:00+00:00",
@@ -22208,7 +22220,7 @@
 "confidence": 5,
 "call": "BUY",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.02103686842285288,
@@ -22221,7 +22233,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 265.58,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.012897,
+"after_cost": -0.013897,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|AAPL|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|AAPL|2026-11-17T21:00:00+00:00",
@@ -22240,7 +22258,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": 0.018502558589815355,
@@ -22253,7 +22271,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 341.54,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.029468,
+"after_cost": -0.030468,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|MSFT|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|MSFT|2026-11-17T21:00:00+00:00",
@@ -22272,7 +22296,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": 0.011568121946989833,
@@ -22285,7 +22309,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 458.91,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.093493,
+"after_cost": -0.094493,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|NVDA|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|NVDA|2026-11-17T21:00:00+00:00",
@@ -22304,7 +22334,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": 0.009519244078547952,
@@ -22317,7 +22347,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 134.93,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.13206,
+"after_cost": -0.13306,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|AMZN|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|AMZN|2026-11-17T21:00:00+00:00",
@@ -22336,7 +22372,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": 0.02189148717454076,
@@ -22349,7 +22385,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 272.83,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": 0.057932,
+"after_cost": 0.056932,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|GOOGL|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|GOOGL|2026-11-17T21:00:00+00:00",
@@ -22368,7 +22410,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": 0.018502558589815355,
@@ -22381,7 +22423,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 289.92,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": 0.03469,
+"after_cost": 0.03369,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|META|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|META|2026-11-17T21:00:00+00:00",
@@ -22400,7 +22448,7 @@
 "confidence": 5,
 "call": "BUY",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.02103686842285288,
@@ -22413,7 +22461,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 732.04,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": 0.182866,
+"after_cost": 0.181866,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|TSLA|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|TSLA|2026-11-17T21:00:00+00:00",
@@ -22432,7 +22486,7 @@
 "confidence": 5,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.02103686842285288,
@@ -22445,7 +22499,13 @@
 "filters": false,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 392.16,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": 0.031701,
+"after_cost": 0.030701,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|JPM|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|JPM|2026-11-17T21:00:00+00:00",
@@ -22464,7 +22524,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": 0.018502558589815355,
@@ -22477,7 +22537,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 307.5,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.068069,
+"after_cost": -0.069069,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|V|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|V|2026-11-17T21:00:00+00:00",
@@ -22496,7 +22562,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": 0.011568121946989833,
@@ -22509,7 +22575,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 438.72,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": 0.052667,
+"after_cost": 0.051667,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|XOM|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|XOM|2026-11-17T21:00:00+00:00",
@@ -22528,7 +22600,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": 0.02189148717454076,
@@ -22541,7 +22613,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 158.67,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.051074,
+"after_cost": -0.052074,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|UNH|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|UNH|2026-11-17T21:00:00+00:00",
@@ -22560,7 +22638,7 @@
 "confidence": 5,
 "call": "BUY",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.02103686842285288,
@@ -22573,7 +22651,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 344.11,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.116942,
+"after_cost": -0.117942,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|JNJ|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|JNJ|2026-11-17T21:00:00+00:00",
@@ -22592,7 +22676,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": 0.02189148717454076,
@@ -22605,7 +22689,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 254.42,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.087119,
+"after_cost": -0.088119,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|WMT|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|WMT|2026-11-17T21:00:00+00:00",
@@ -22624,7 +22714,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": 0.02189148717454076,
@@ -22637,7 +22727,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 122.94,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.035916,
+"after_cost": -0.036916,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|HD|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|HD|2026-11-17T21:00:00+00:00",
@@ -22656,7 +22752,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": 0.011568121946989833,
@@ -22669,7 +22765,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 330.44,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.025279,
+"after_cost": -0.026279,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|KO|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|KO|2026-11-17T21:00:00+00:00",
@@ -22688,7 +22790,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": 0.02189148717454076,
@@ -22701,7 +22803,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 93.28,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.055775,
+"after_cost": -0.056775,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|BAC|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|BAC|2026-11-17T21:00:00+00:00",
@@ -22720,7 +22828,7 @@
 "confidence": 5,
 "call": "BUY",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.02103686842285288,
@@ -22733,7 +22841,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 46.53,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.058859,
+"after_cost": -0.059859,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:LogReg.enet|COST|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:LogReg.enet|COST|2026-11-17T21:00:00+00:00",
@@ -22752,7 +22866,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-11-18T07:55:51+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": 0.02189148717454076,
@@ -22765,7 +22879,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 1047.7,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.056194,
+"after_cost": -0.057194,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|SPY|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|SPY|2026-11-17T21:00:00+00:00",
@@ -22784,7 +22904,7 @@
 "confidence": 5,
 "call": "BUY",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 5,
 "expected": 0.01704866469087142,
@@ -22797,7 +22917,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 728.7,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.005106,
+"after_cost": -0.006106,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|QQQ|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|QQQ|2026-11-17T21:00:00+00:00",
@@ -22816,7 +22942,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": 0.017830441248165838,
@@ -22829,7 +22955,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 669.19,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": 0.018632,
+"after_cost": 0.017632,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|IWM|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|IWM|2026-11-17T21:00:00+00:00",
@@ -22848,7 +22980,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": 0.016666465599751067,
@@ -22861,7 +22993,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 265.58,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.012897,
+"after_cost": -0.013897,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|AAPL|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|AAPL|2026-11-17T21:00:00+00:00",
@@ -22880,7 +23018,7 @@
 "confidence": 4,
 "call": "BUY",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": 0.017830441248165838,
@@ -22893,7 +23031,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 341.54,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.029468,
+"after_cost": -0.030468,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|MSFT|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|MSFT|2026-11-17T21:00:00+00:00",
@@ -22912,7 +23056,7 @@
 "confidence": 4,
 "call": "BUY",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": 0.017830441248165838,
@@ -22925,7 +23069,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 458.91,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.093493,
+"after_cost": -0.094493,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|NVDA|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|NVDA|2026-11-17T21:00:00+00:00",
@@ -22944,7 +23094,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": 0.016666465599751067,
@@ -22957,7 +23107,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 134.93,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.13206,
+"after_cost": -0.13306,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|AMZN|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|AMZN|2026-11-17T21:00:00+00:00",
@@ -22976,7 +23132,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": 0.016976073374974858,
@@ -22989,7 +23145,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 272.83,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": 0.057932,
+"after_cost": 0.056932,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|GOOGL|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|GOOGL|2026-11-17T21:00:00+00:00",
@@ -23008,7 +23170,7 @@
 "confidence": 4,
 "call": "BUY",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": 0.017830441248165838,
@@ -23021,7 +23183,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 289.92,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": 0.03469,
+"after_cost": 0.03369,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|META|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|META|2026-11-17T21:00:00+00:00",
@@ -23040,7 +23208,7 @@
 "confidence": 4,
 "call": "BUY",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": 0.017830441248165838,
@@ -23053,7 +23221,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 732.04,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": 0.182866,
+"after_cost": 0.181866,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|TSLA|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|TSLA|2026-11-17T21:00:00+00:00",
@@ -23072,7 +23246,7 @@
 "confidence": 4,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": 0.017830441248165838,
@@ -23085,7 +23259,13 @@
 "filters": false,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 392.16,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": 0.031701,
+"after_cost": 0.030701,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|JPM|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|JPM|2026-11-17T21:00:00+00:00",
@@ -23104,7 +23284,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": 0.016666465599751067,
@@ -23117,7 +23297,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 307.5,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.068069,
+"after_cost": -0.069069,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|V|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|V|2026-11-17T21:00:00+00:00",
@@ -23136,7 +23322,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": 0.016666465599751067,
@@ -23149,7 +23335,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 438.72,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": 0.052667,
+"after_cost": 0.051667,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|XOM|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|XOM|2026-11-17T21:00:00+00:00",
@@ -23168,7 +23360,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": 0.016666465599751067,
@@ -23181,7 +23373,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 158.67,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.051074,
+"after_cost": -0.052074,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|UNH|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|UNH|2026-11-17T21:00:00+00:00",
@@ -23200,7 +23398,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": 0.016976073374974858,
@@ -23213,7 +23411,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 344.11,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.116942,
+"after_cost": -0.117942,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|JNJ|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|JNJ|2026-11-17T21:00:00+00:00",
@@ -23232,7 +23436,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": 0.01400355299729129,
@@ -23245,7 +23449,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 254.42,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.087119,
+"after_cost": -0.088119,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|WMT|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|WMT|2026-11-17T21:00:00+00:00",
@@ -23264,7 +23474,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": 0.016976073374974858,
@@ -23277,7 +23487,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 122.94,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.035916,
+"after_cost": -0.036916,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|HD|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|HD|2026-11-17T21:00:00+00:00",
@@ -23296,7 +23512,7 @@
 "confidence": 3,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 3,
 "expected": 0.016666465599751067,
@@ -23309,7 +23525,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 330.44,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.025279,
+"after_cost": -0.026279,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|KO|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|KO|2026-11-17T21:00:00+00:00",
@@ -23328,7 +23550,7 @@
 "confidence": 1,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 1,
 "expected": 0.01400355299729129,
@@ -23341,7 +23563,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 93.28,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.055775,
+"after_cost": -0.056775,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|BAC|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|BAC|2026-11-17T21:00:00+00:00",
@@ -23360,7 +23588,7 @@
 "confidence": 4,
 "call": "BUY",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 4,
 "expected": 0.017830441248165838,
@@ -23373,7 +23601,13 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 46.53,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.058859,
+"after_cost": -0.059859,
+"settled": "2026-12-22T22:06:57+00:00"
 },
 "rot:equity:1d:three-way:24:HistGBM|COST|2026-11-17T21:00:00+00:00": {
 "id": "rot:equity:1d:three-way:24:HistGBM|COST|2026-11-17T21:00:00+00:00",
@@ -23392,7 +23626,7 @@
 "confidence": 2,
 "call": "NO TRADE",
 "issued": "2026-11-18T17:33:18+00:00",
-"status": "open",
+"status": "settled",
 "why": {
 "group": 2,
 "expected": 0.016976073374974858,
@@ -23405,6 +23639,12 @@
 "filters": true,
 "floor": 0.0,
 "clears": true
-}
+},
+"how": "time",
+"exit_price": 1047.7,
+"exit_time": "2026-12-22T21:00:00+00:00",
+"ret": -0.056194,
+"after_cost": -0.057194,
+"settled": "2026-12-22T22:06:57+00:00"
 }
 }
