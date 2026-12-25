@@ -1,11 +1,11 @@
 {
- "built": "2026-12-24T23:33:36+00:00",
+ "built": "2026-12-25T00:37:23+00:00",
  "rule": "confirmed-best-rule.md, version 1",
  "eligible": 0,
  "best": null,
  "configs": {
   "preset:best:equity": {
-   "issued": 1180,
+   "issued": 1200,
    "settled": 880,
    "buys": 306,
    "passes": 574,
@@ -125,7 +125,7 @@
    "confirmed": false
   },
   "preset:threeway:equity": {
-   "issued": 1180,
+   "issued": 1200,
    "settled": 880,
    "buys": 367,
    "passes": 513,
@@ -245,7 +245,7 @@
    "confirmed": false
   },
   "preset:quick:equity": {
-   "issued": 1180,
+   "issued": 1200,
    "settled": 880,
    "buys": 373,
    "passes": 507,
@@ -811,7 +811,7 @@
    "confirmed": false
   },
   "rot:equity:1d:barrier:12:LogReg.glm": {
-   "issued": 200,
+   "issued": 220,
    "settled": 180,
    "buys": 41,
    "passes": 139,
@@ -1094,44 +1094,44 @@
    "confirmed": false
   },
   "preset:best:crypto": {
-   "issued": 6210,
-   "settled": 6048,
+   "issued": 6237,
+   "settled": 6075,
    "buys": 136,
-   "passes": 5912,
+   "passes": 5939,
    "buy_mean": -0.007942242647058824,
-   "pass_mean": -0.006899197395128552,
+   "pass_mean": -0.006974424650614582,
    "baskets": 20,
    "basket_mean": -0.009288800000000002,
    "calibration": [
     {
      "confidence": 1,
-     "n": 2533,
-     "predicted": -0.0013719545562748301,
-     "realised": -0.00858722542439795
+     "n": 2551,
+     "predicted": -0.0013994400382797499,
+     "realised": -0.008683302626421013
     },
     {
      "confidence": 2,
-     "n": 1319,
-     "predicted": -0.0022622486855248926,
-     "realised": -0.007576809704321457
+     "n": 1324,
+     "predicted": -0.002267393812058598,
+     "realised": -0.007612111782477341
     },
     {
      "confidence": 3,
-     "n": 856,
-     "predicted": -0.002530375604370818,
-     "realised": -0.005599250000000001
+     "n": 858,
+     "predicted": -0.002531042548553612,
+     "realised": -0.005662931235431235
     },
     {
      "confidence": 4,
-     "n": 632,
-     "predicted": -0.0012071412375169743,
-     "realised": -0.0053318322784810124
+     "n": 633,
+     "predicted": -0.0012095669412929189,
+     "realised": -0.005377878357030016
     },
     {
      "confidence": 5,
-     "n": 708,
-     "predicted": 0.0008460947131965416,
-     "realised": -0.0027687429378531084
+     "n": 709,
+     "predicted": 0.000847752424470354,
+     "realised": -0.0028331734837799727
     }
    ],
    "weekly": [
@@ -1221,10 +1221,10 @@
     },
     {
      "week": "2026-12-21",
-     "settled": 324,
+     "settled": 351,
      "buys": 2,
      "buy_mean": -0.033253000000000005,
-     "all_mean": -0.010253885802469135
+     "all_mean": -0.011268695156695157
     }
    ],
    "hold": {
@@ -1235,7 +1235,7 @@
    "confirmed": false
   },
   "preset:threeway:crypto": {
-   "issued": 2241,
+   "issued": 2268,
    "settled": 1728,
    "buys": 150,
    "passes": 1578,
@@ -1355,44 +1355,44 @@
    "confirmed": false
   },
   "preset:quick:crypto": {
-   "issued": 6210,
-   "settled": 6048,
+   "issued": 6237,
+   "settled": 6075,
    "buys": 21,
-   "passes": 6027,
+   "passes": 6054,
    "buy_mean": -0.018702619047619048,
-   "pass_mean": -0.006866964990874398,
+   "pass_mean": -0.006940907003633962,
    "baskets": 5,
    "basket_mean": -0.02816825,
    "calibration": [
     {
      "confidence": 1,
-     "n": 3913,
-     "predicted": -0.004496581265299744,
-     "realised": -0.00530975261947355
+     "n": 3921,
+     "predicted": -0.0044983309762255,
+     "realised": -0.005359299413414945
     },
     {
      "confidence": 2,
-     "n": 1158,
-     "predicted": -0.00436885979247654,
-     "realised": -0.00822006390328152
+     "n": 1166,
+     "predicted": -0.0043734179412729685,
+     "realised": -0.008216453687821612
     },
     {
      "confidence": 3,
-     "n": 577,
-     "predicted": -0.002915456583788985,
-     "realised": -0.009054332755632583
+     "n": 585,
+     "predicted": -0.0029255880331461805,
+     "realised": -0.009323242735042736
     },
     {
      "confidence": 4,
-     "n": 286,
-     "predicted": -0.0013850542696788614,
-     "realised": -0.015639835664335668
+     "n": 288,
+     "predicted": -0.0013817127953914454,
+     "realised": -0.01572759375
     },
     {
      "confidence": 5,
-     "n": 114,
-     "predicted": -5.5831844174778605e-05,
-     "realised": -0.015672929824561404
+     "n": 115,
+     "predicted": -5.035370006815046e-05,
+     "realised": -0.01595794782608696
     }
    ],
    "weekly": [
@@ -1482,10 +1482,10 @@
     },
     {
      "week": "2026-12-21",
-     "settled": 324,
+     "settled": 351,
      "buys": 0,
      "buy_mean": null,
-     "all_mean": -0.010253885802469135
+     "all_mean": -0.011268695156695157
     }
    ],
    "hold": {
@@ -4718,7 +4718,7 @@
    "confirmed": false
   },
   "trial:short:equity": {
-   "issued": 920,
+   "issued": 940,
    "settled": 740,
    "buys": 2,
    "passes": 738,
@@ -4831,7 +4831,7 @@
    "confirmed": false
   },
   "trial:trend:equity": {
-   "issued": 920,
+   "issued": 940,
    "settled": 620,
    "buys": 16,
    "passes": 604,
@@ -5077,38 +5077,38 @@
    "confirmed": false
   },
   "trial:short:crypto": {
-   "issued": 4617,
-   "settled": 4536,
+   "issued": 4644,
+   "settled": 4563,
    "buys": 15,
-   "passes": 4521,
+   "passes": 4548,
    "buy_mean": -0.0030499333333333318,
-   "pass_mean": -0.006342615350586152,
+   "pass_mean": -0.006167726253298153,
    "baskets": 5,
    "basket_mean": -0.009399033333333333,
    "calibration": [
     {
      "confidence": 1,
-     "n": 1908,
-     "predicted": -0.0019035506206341692,
-     "realised": -0.00623965251572327
+     "n": 1917,
+     "predicted": -0.0019163981722168139,
+     "realised": -0.006116364110589462
     },
     {
      "confidence": 2,
-     "n": 829,
-     "predicted": -0.002146581174305701,
-     "realised": -0.008376361881785283
+     "n": 840,
+     "predicted": -0.002150964530137782,
+     "realised": -0.00785224642857143
     },
     {
      "confidence": 3,
-     "n": 648,
-     "predicted": -0.0018051036989361112,
-     "realised": -0.006161779320987653
+     "n": 654,
+     "predicted": -0.001814628887417622,
+     "realised": -0.0059583807339449535
     },
     {
      "confidence": 4,
-     "n": 485,
-     "predicted": -0.0017345699557991417,
-     "realised": -0.00771641649484536
+     "n": 486,
+     "predicted": -0.0017337530078424305,
+     "realised": -0.007700973251028806
     },
     {
      "confidence": 5,
@@ -5190,10 +5190,10 @@
     },
     {
      "week": "2026-12-21",
-     "settled": 297,
+     "settled": 324,
      "buys": 0,
      "buy_mean": null,
-     "all_mean": -0.0009457609427609428
+     "all_mean": 0.0010594259259259272
     }
    ],
    "hold": {
@@ -5204,44 +5204,44 @@
    "confirmed": false
   },
   "trial:loose:crypto": {
-   "issued": 4590,
-   "settled": 4428,
+   "issued": 4617,
+   "settled": 4455,
    "buys": 193,
-   "passes": 4235,
+   "passes": 4262,
    "buy_mean": -0.009014170984455958,
-   "pass_mean": -0.00777286824085006,
+   "pass_mean": -0.007872160957297045,
    "baskets": 19,
    "basket_mean": -0.01148265350877193,
    "calibration": [
     {
      "confidence": 1,
-     "n": 1946,
-     "predicted": -0.0012769918960283747,
-     "realised": -0.010995337615621787
+     "n": 1964,
+     "predicted": -0.001313562564296698,
+     "realised": -0.011098060081466396
     },
     {
      "confidence": 2,
-     "n": 796,
-     "predicted": -0.002655732903734748,
-     "realised": -0.00751966959798995
+     "n": 801,
+     "predicted": -0.0026617812513497,
+     "realised": -0.007578378277153557
     },
     {
      "confidence": 3,
-     "n": 565,
-     "predicted": -0.0026716569829323376,
-     "realised": -0.006232023008849558
+     "n": 567,
+     "predicted": -0.0026721678742052026,
+     "realised": -0.0063261552028218695
     },
     {
      "confidence": 4,
-     "n": 446,
-     "predicted": -0.0011390875343596659,
-     "realised": -0.004459847533632287
+     "n": 447,
+     "predicted": -0.0011426748368055944,
+     "realised": -0.004527004474272931
     },
     {
      "confidence": 5,
-     "n": 675,
-     "predicted": 0.0007567639000405966,
-     "realised": -0.0026149081481481483
+     "n": 676,
+     "predicted": 0.0007586346812629175,
+     "realised": -0.0026827115384615383
     }
    ],
    "weekly": [
@@ -5317,10 +5317,10 @@
     },
     {
      "week": "2026-12-21",
-     "settled": 297,
+     "settled": 324,
      "buys": 6,
      "buy_mean": 0.0010194999999999985,
-     "all_mean": -0.009267424242424244
+     "all_mean": -0.010449006172839507
     }
    ],
    "hold": {
@@ -5331,44 +5331,44 @@
    "confirmed": false
   },
   "trial:trend:crypto": {
-   "issued": 4590,
-   "settled": 4428,
+   "issued": 4617,
+   "settled": 4455,
    "buys": 32,
-   "passes": 4396,
+   "passes": 4423,
    "buy_mean": -0.012879999999999999,
-   "pass_mean": -0.007790189262966333,
+   "pass_mean": -0.007885761926294371,
    "baskets": 7,
    "basket_mean": -0.0057726904761904755,
    "calibration": [
     {
      "confidence": 1,
-     "n": 1946,
-     "predicted": -0.0012769918960283747,
-     "realised": -0.010995337615621787
+     "n": 1964,
+     "predicted": -0.001313562564296698,
+     "realised": -0.011098060081466396
     },
     {
      "confidence": 2,
-     "n": 795,
-     "predicted": -0.0026560555525369177,
-     "realised": -0.007411089308176101
+     "n": 800,
+     "predicted": -0.002662109444031375,
+     "realised": -0.00747055
     },
     {
      "confidence": 3,
-     "n": 566,
-     "predicted": -0.002671860286617928,
-     "realised": -0.0063868091872791525
+     "n": 568,
+     "predicted": -0.002672369562576279,
+     "realised": -0.006480230633802817
     },
     {
      "confidence": 4,
-     "n": 446,
-     "predicted": -0.0011390875343596659,
-     "realised": -0.004459847533632287
+     "n": 447,
+     "predicted": -0.0011426748368055944,
+     "realised": -0.004527004474272931
     },
     {
      "confidence": 5,
-     "n": 675,
-     "predicted": 0.0007376300515503441,
-     "realised": -0.0026149081481481483
+     "n": 676,
+     "predicted": 0.000739529137282266,
+     "realised": -0.0026827115384615383
     }
    ],
    "weekly": [
@@ -5444,10 +5444,10 @@
     },
     {
      "week": "2026-12-21",
-     "settled": 297,
+     "settled": 324,
      "buys": 0,
      "buy_mean": null,
-     "all_mean": -0.009267424242424244
+     "all_mean": -0.010449006172839507
     }
    ],
    "hold": {
